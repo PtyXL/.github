@@ -31,6 +31,9 @@ Record terminal sessions in asciinema v2 format, stored encrypted in your local 
 **Local AI Copilot**  
 Session-aware AI with full terminal and SFTP context. Run Ollama models locally or connect OpenAI. Your infrastructure secrets stay on your machine.
 
+**Visual Provision Builder** *(New in v0.5.8)*
+Automate servers visually by connecting tiles instead of writing shell scripts. Build execution pipelines with package management, file transfers, service controls, and firewalls—running entirely local and secure via SSH.
+
 **High-density multi-grid layout**  
 Manage multiple persistent connections simultaneously in a single window. Designed for engineers who live in the terminal.
 
